@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T13:23:26.900Z",
+ "updated": "2026-12-07T13:23:22.299Z",
  "brands": {
   "rundot": {
    "all": "https://podcasts.rundot.com/podcasts",
@@ -49,6 +49,20 @@
    "all": "https://podcasts.tridot.com/podcasts",
    "episodes": [
     {
+     "slug": "heather-comer-yun-the-best-is-yet-to-come",
+     "title": "Heather Comer Yun: The Best Is Yet To Come",
+     "image": "https://pf-podcast-assets-production.s3.amazonaws.com/podcast/uploads/episode-thumb/b22770ad-ca8d-420d-9841-131d971b8086.png",
+     "url": "https://podcasts.tridot.com/podcasts/heather-comer-yun-the-best-is-yet-to-come",
+     "check": "200/200"
+    },
+    {
+     "slug": "part-two-answering-the-biggest-questions-about-tridot",
+     "title": "Part Two: Answering The Biggest Questions About TriDot",
+     "image": "https://pf-podcast-assets-production.s3.amazonaws.com/podcast/uploads/episode-thumb/2ead6955-5317-4eb6-a691-bd2c65829d11.png",
+     "url": "https://podcasts.tridot.com/podcasts/part-two-answering-the-biggest-questions-about-tridot",
+     "check": "200/200"
+    },
+    {
      "slug": "part-one-answering-the-biggest-questions-about-tridot",
      "title": "Part One: Answering The Biggest Questions About TriDot",
      "image": "https://pf-podcast-assets-production.s3.amazonaws.com/podcast/uploads/episode-thumb/bc816985-23f5-4a87-a53d-5bf89f2963fd.png",
@@ -59,33 +73,19 @@
      "slug": "the-story-of-supertri-and-why-you-should-totally-race-one",
      "title": "The Story of Supertri (And Why You Should Totally Race One)",
      "image": "https://pf-podcast-assets-production.s3.amazonaws.com/podcast/uploads/episode-thumb/c7d26f6a-e6e8-4e16-834d-cdcbec6be5b1.webp",
-     "url": "https://podcasts.tridot.com/podcasts/the-story-of-supertri-and-why-you-should-totally-race-one",
-     "check": "200/200"
+     "url": "https://podcasts.tridot.com/podcasts/the-story-of-supertri-and-why-you-should-totally-race-one"
     },
     {
      "slug": "thriving-in-triathlon-on-a-budget",
      "title": "Thriving in Triathlon on a Budget",
      "image": "https://pf-podcast-assets-production.s3.amazonaws.com/podcast/uploads/episode-thumb/855341f4-e724-4db0-aa4f-990e18158e55.jpg",
-     "url": "https://podcasts.tridot.com/podcasts/thriving-in-triathlon-on-a-budget",
-     "check": "200/200"
+     "url": "https://podcasts.tridot.com/podcasts/thriving-in-triathlon-on-a-budget"
     },
     {
      "slug": "thriving-as-a-triathlete-at-the-front-of-the-pack",
      "title": "Thriving as a Triathlete at the Front of the Pack",
      "image": "https://pf-podcast-assets-production.s3.amazonaws.com/podcast/uploads/episode-thumb/188f09ec-22a2-47e3-b157-69eb16abfb3f.jpg",
      "url": "https://podcasts.tridot.com/podcasts/thriving-as-a-triathlete-at-the-front-of-the-pack"
-    },
-    {
-     "slug": "thriving-in-triathlon-as-a-diabetic",
-     "title": "Thriving in Triathlon as a Diabetic",
-     "image": "https://pf-podcast-assets-production.s3.amazonaws.com/podcast/uploads/episode-thumb/6e75e053-18e2-4887-9606-ae720ec20f76.png",
-     "url": "https://podcasts.tridot.com/podcasts/thriving-in-triathlon-as-a-diabetic"
-    },
-    {
-     "slug": "thriving-as-a-triathlete-in-the-middle-of-the-pack",
-     "title": "Thriving as a Triathlete in the Middle of the Pack",
-     "image": "https://pf-podcast-assets-production.s3.amazonaws.com/podcast/uploads/episode-thumb/cdf81eb1-fd8d-49ff-aa6e-ed3fa877e4cd.webp",
-     "url": "https://podcasts.tridot.com/podcasts/thriving-as-a-triathlete-in-the-middle-of-the-pack"
     }
    ]
   }
