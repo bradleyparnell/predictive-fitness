@@ -74,6 +74,17 @@ h2.h{font-size:52px;margin:14px 0 22px}
 .stage .m{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:46px;line-height:1.05}
 .stage .m small{font-size:22px}
 .pending{background:#fff6c2;border-radius:10px;padding:18px 20px;font-size:15px;color:#5a4a00;margin-top:26px}
+.day{border-top:2px solid #111;padding:28px 0 8px;margin-top:30px}
+.day-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px}
+.day-n{font-size:14px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--red)}
+.day-m{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:52px;line-height:1}
+.day-m small{font-size:22px}
+.aside{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-style:italic;font-size:28px;line-height:1.15;text-transform:uppercase;margin-top:22px}
+.pull.dnf{background:#111;padding:120px 0}
+.pull.dnf blockquote p{font-size:clamp(32px,4.2vw,56px);line-height:1.05}
+.pull.dnf:before{display:none}
+.said-close{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-style:italic;text-transform:uppercase;font-size:clamp(30px,3.6vw,44px);line-height:1.05;max-width:820px;margin:0 auto}
+.said-close span{color:var(--red)}
 /* GALLERY */
 .gallery{max-width:1180px;margin:0 auto;padding:0 40px;display:grid;grid-template-columns:repeat(4,1fr);gap:28px;align-items:center}
 .gallery figure{margin:0}
@@ -110,7 +121,7 @@ footer{background:#000;color:#9a9a9a;text-align:center;padding:36px 20px;font-si
 </style>
 </head>
 <body>
-<div class="draft-bar">PROTOTYPE for review. Not live. Yellow boxes mark parts waiting on the rest of Joel's story.</div>
+<div class="draft-bar">PROTOTYPE for review. Not live.</div>
 
 <header class="hero">
   <nav>
@@ -152,14 +163,14 @@ footer{background:#000;color:#9a9a9a;text-align:center;padding:36px 20px;font-si
   <div class="wrap lede reveal">
     <span class="said">&ldquo;I bet I can <span>TriDot</span> my way through the Sahara.&rdquo;</span>
     <div class="attrib">Things Joel has said to himself.</div>
-    <p style="margin-top:30px">When a friend invited him to a multi-stage desert ultramarathon in Mauritania, Joel did not switch to a new plan or a new sport. He packed the training he already trusted.</p>
+    <p style="margin-top:30px">When a friend invited him to his desert ultramarathon in Mauritania, Joel figured he could TriDot his way through it. Three days. Three ultramarathon distances. Soft sand and mid-90s heat.</p>
     <p>&ldquo;I don't know if TriDot has ever gone to the Sahara before, but it definitely has now.&rdquo;</p>
   </div>
 </section>
 
 <section class="before">
   <div class="before-grid">
-    <div class="circle reveal"><img src="img/joel-selfie-hood.jpg" alt="Joel Watson in a TriDot cap and hooded sun shirt on the Sahara course"></div>
+    <div class="circle reveal"><img src="img/joel-dawn-start.jpg" alt="Joel Watson standing on the desert course at dawn" style="object-position:center 70%"></div>
     <div class="reveal">
       <div class="eyebrow">Before the desert</div>
       <h2 class="h">Six years. More than he thought he could.</h2>
@@ -192,23 +203,58 @@ footer{background:#000;color:#9a9a9a;text-align:center;padding:36px 20px;font-si
 </div>
 
 <section>
-  <div class="wrap body reveal">
-    <div class="eyebrow">The race</div>
-    <h2 class="h">Three days. Every finish line.</h2>
-    <p>The course started at the north end of the Eye of the Sahara, the Richat Structure. Three days at ultramarathon distance took their toll. Joel crossed every finish line.</p>
-    <div class="stages">
-      <div class="stage"><div class="d">Day one</div><div class="m">37 <small>miles</small></div></div>
-      <div class="stage"><div class="d">Day two</div><div class="m">32 <small>miles</small></div></div>
-      <div class="stage"><div class="d">Day three</div><div class="m">31 <small>miles</small></div></div>
+  <div class="wrap body">
+    <div class="reveal">
+      <div class="eyebrow">The race</div>
+      <h2 class="h">Three days. Every finish line.</h2>
     </div>
-    <div class="pending"><strong>Waiting on Joel:</strong> day-by-day recap, the near DNF moment, how he trained for it with TriDot (swim, bike, run mix, long days, heat), and what's next. We'll use his words.</div>
+    <div class="day reveal">
+      <div class="day-head"><span class="day-n">Day one</span><span class="day-m">37 <small>miles</small></span></div>
+      <p>The race started at the north end of the Eye of the Sahara, the Richat Structure, and ran south straight across it toward a small Berber-style tent camp in the dunes. The high was in the mid-90s, and the sand baked through the afternoon.</p>
+      <p>Joel felt good and moved well, finishing about an hour and a half ahead of the next athlete. Wiped, but proud.</p>
+      <p class="aside">&ldquo;37 miles is emotionally twice as long as a marathon.&rdquo;</p>
+    </div>
+    <div class="day reveal">
+      <div class="day-head"><span class="day-n">Day two</span><span class="day-m">32 <small>miles</small></span></div>
+      <p>&ldquo;The next day dawned and my legs felt like I had recently run 37 miles.&rdquo; The legs never came around. The other two lead athletes were grinding too. Toward the end, it broke him mentally. He was ready to quit, justifications and all.</p>
+      <p>Then one question he could not get past.</p>
+    </div>
+  </div>
+</section>
+
+<div class="pull dnf">
+  <blockquote class="reveal">
+    <p>&ldquo;If I stop now, will I look back on this decision with contentment and <span>pride</span> for what I accomplished, or with regret?&rdquo;</p>
+    <cite>Joel Watson, day two</cite>
+  </blockquote>
+</div>
+
+<section>
+  <div class="wrap body">
+    <div class="day reveal" style="border-top:0;padding-top:0">
+      <p>He knew the answer. He finished the 32 miles, ate a little and went straight to his tent cot.</p>
+    </div>
+    <div class="day reveal">
+      <div class="day-head"><span class="day-n">Day three</span><span class="day-m">31 <small>miles</small></span></div>
+      <p>Nine hours of uninterrupted sleep later, he woke up resolved to finish. &ldquo;I knew I would always regret quitting during this once-in-a-lifetime opportunity to race in such a wild place.&rdquo;</p>
+      <p>The first half marathon went well. Then the pace dropped, and it became a game of &ldquo;hang on for dear life&rdquo; with the athlete beside him. Joel held on for about 14 more miles before letting him go for the last 5K, then pushed his walk as fast as he could across the soft sand of the wadi.</p>
+      <p>At mile 31 he crossed &ldquo;the most welcome finish line of my life.&rdquo; The rest of the field came in not long after, and everyone gathered in a tent for a Mauritanian tea ceremony.</p>
+    </div>
+  </div>
+</section>
+
+<section class="before" style="text-align:center">
+  <div class="wrap reveal">
+    <div class="circle" style="max-width:220px;margin:0 auto 28px"><img src="img/joel-selfie-gravel.jpg" alt="Joel Watson smiling in a TriDot cap in the Sahara"></div>
+    <p class="said-close">&ldquo;I am elated to have completed this insane race and so glad I had <span>TriDot</span> in my corner as I prepared.&rdquo;</p>
+    <div class="attrib" style="margin-top:14px">Joel Watson, TriDot athlete for six years</div>
   </div>
 </section>
 
 <section style="padding-top:20px;padding-bottom:130px">
   <div class="gallery">
-    <figure class="reveal"><div class="circle"><img src="img/joel-dawn-start.jpg" alt="Joel at dawn on the desert course"></div><figcaption>First light</figcaption></figure>
-    <figure class="reveal"><div class="circle"><img src="img/joel-selfie-gravel.jpg" alt="Joel smiling in a TriDot cap on rocky desert ground"></div><figcaption>Still smiling</figcaption></figure>
+    <figure class="reveal"><div class="circle"><img src="img/joel-dunes-medal.jpg" alt="Joel with his finisher medal on the dunes" style="object-position:center 30%"></div><figcaption>Finisher</figcaption></figure>
+    <figure class="reveal"><div class="circle"><img src="img/joel-selfie-hood.jpg" alt="Joel in a hooded sun shirt and TriDot cap"></div><figcaption>Covered up</figcaption></figure>
     <figure class="reveal"><div class="circle"><img src="img/joel-selfie-speed.jpg" alt="Joel running selfie on the dunes"></div><figcaption>Moving</figcaption></figure>
     <figure class="reveal"><div class="circle"><img src="img/joel-flags-arms.jpg" alt="Joel with arms raised between course flags"></div><figcaption>Every finish line</figcaption></figure>
   </div>
@@ -228,7 +274,7 @@ footer{background:#000;color:#9a9a9a;text-align:center;padding:36px 20px;font-si
     <h3 class="h">Got a story like Joel's?</h3>
     <p>We want to hear how TriDot fits your life and your races.</p>
     <a class="btn outline" href="#">Share your story</a>
-    <div class="pending" style="text-align:left">Button needs a destination: a short HubSpot form (name, email, race, story, photos, permission checkbox). Not built yet.</div>
+    <div class="pending" style="text-align:left">Prototype note: this button needs a destination (a short story-submission form). Not built yet.</div>
   </div>
 </section>
 
