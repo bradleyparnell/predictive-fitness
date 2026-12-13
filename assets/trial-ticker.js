@@ -13,7 +13,13 @@
   var ICON = brand === 'tridot'
     ? '<svg viewBox="0 0 116 116" width="40" height="40" aria-hidden="true"><path fill="#EA0029" d="M108.917 31.6122C105.303 41.4532 94.9557 47.4627 84.3555 45.2848C82.8102 44.9686 81.3462 44.4806 79.9545 43.8661L75.2373 48.3122C76.6561 51.3576 77.1622 54.8639 76.4302 58.4063C74.6319 67.1991 66.047 72.8561 57.2542 71.0578C55.6637 70.7324 54.1815 70.1722 52.817 69.4402L48.5878 73.4254C50.0518 75.8834 50.6483 78.8656 50.0338 81.8839C48.7144 88.3181 42.4338 92.4569 35.9996 91.1375C29.5745 89.8182 25.4176 83.5285 26.746 77.1034C28.0653 70.6692 34.3457 66.5303 40.7799 67.8497C41.7107 68.0395 42.5784 68.3467 43.4007 68.7263L47.0154 64.1537C44.693 60.6745 43.708 56.3007 44.6117 51.8727C46.41 43.0799 55.004 37.4319 63.7878 39.2212C64.6101 39.3929 65.3962 39.6368 66.1643 39.917L70.0683 34.9739C67.4838 30.5458 66.4445 25.2051 67.556 19.7921C68.9567 12.9602 73.448 7.58334 79.2677 4.74579C76.1952 3.52582 72.9782 2.54081 69.6255 1.85401C38.6835 -4.48078 8.4374 15.4453 2.1026 46.3964C-4.25026 77.3384 15.7121 107.575 46.645 113.919C77.6051 120.272 107.824 100.328 114.177 69.386C116.915 56.0296 114.746 42.8178 108.917 31.6031V31.6122Z"/></svg>'
     : '<svg viewBox="0 0 24 24" width="40" height="40" aria-hidden="true"><path fill="#53b956" d="M22.5646 6.49157C21.7935 8.54549 19.6422 9.79997 17.4369 9.34702C17.1189 9.29484 16.7988 9.1863 16.5078 9.05271L15.5247 9.98574C15.8177 10.6265 15.9237 11.3467 15.7637 12.0939C15.3916 13.9349 13.5854 15.1352 11.7521 14.7344C11.4341 14.6822 11.114 14.5737 10.8501 14.415L9.97293 15.2416C10.266 15.7488 10.3969 16.3896 10.266 17.0033C9.99995 18.3642 8.67177 19.218 7.3436 18.9508C5.9884 18.6836 5.13828 17.3498 5.40434 16.016C5.67039 14.6551 6.99856 13.8014 8.32674 14.0685C8.5138 14.1207 8.69879 14.175 8.88586 14.2564L9.62997 13.2962C9.15191 12.5761 8.9399 11.641 9.12489 10.7351C9.49695 8.89407 11.3032 7.721 13.1364 8.09463C13.2965 8.12177 13.4815 8.17395 13.6415 8.22822L14.4646 7.18665C13.9325 6.25361 13.7205 5.13272 13.9325 4.01183C14.2256 2.57158 15.1547 1.45069 16.3769 0.864155C15.7387 0.596978 15.0757 0.411207 14.3565 0.250483C7.89856 -1.08749 1.5757 3.10176 0.247523 9.58498C-1.08065 16.0682 3.09094 22.4178 9.54683 23.7516C16.0297 25.0854 22.3256 20.8962 23.6538 14.4129C24.2129 11.6118 23.7598 8.83772 22.5646 6.48948V6.49157Z"/></svg>';
-  var FIRST = 4000, GAP = 14000, SHOW = 6000, MAX_PAGE = 8, MAX_SESSION = 16;
+  var MOBILE = window.innerWidth <= 768;
+  // Phones: fewer, later cards so they don't crowd the chat button (2026-12-13).
+  var FIRST = MOBILE ? 12000 : 4000, GAP = MOBILE ? 25000 : 14000, SHOW = 6000, MAX_PAGE = MOBILE ? 3 : 8, MAX_SESSION = MOBILE ? 6 : 16;
+  function chatOpen() {
+    var h = document.documentElement;
+    return /hs-messages-widget-open|hs-messages-mobile/.test(h.className) || /hs-messages-widget-open/.test(document.body.className);
+  }
 
   function ago(ts) {
     var m = Math.max(1, Math.round((Date.now() - new Date(ts).getTime()) / 60000));
@@ -40,7 +46,7 @@
     '@keyframes ttp{0%{box-shadow:0 0 0 0 ' + COLOR + '66}70%{box-shadow:0 0 0 6px ' + COLOR + '00}100%{box-shadow:0 0 0 0 ' + COLOR + '00}}' +
     '#tt-card .tt-x{all:unset;box-sizing:border-box;display:flex;align-items:center;justify-content:center;box-shadow:none;text-shadow:none;margin:0;min-width:0;min-height:0;font-family:Arial,sans-serif;font-weight:400;position:absolute;top:8px;right:8px;width:22px;height:22px;border:0;border-radius:50%;background:transparent;color:#a0a0a0;font-size:16px;line-height:22px;cursor:pointer;padding:0;transition:background .2s,color .2s}' +
     '#tt-card .tt-x:hover{background:#f1f1f1;color:#111}' +
-    '@media (max-width:768px){#tt-card{left:12px;width:300px}}' +
+    '@media (max-width:768px){#tt-card{left:12px;width:280px;max-width:calc(100vw - 100px)}}' +
     '@media (prefers-reduced-motion:reduce){#tt-card{transition:opacity .2s;transform:none}#tt-card .tt-dot{animation:none}}';
 
   function bottomOffset() {
@@ -70,7 +76,7 @@
     function next() {
       var count = parseInt(S.getItem('tt_n') || '0', 10);
       if (shown >= MAX_PAGE || count >= MAX_SESSION || S.getItem('tt_off')) return;
-      if (document.hidden) { timer = setTimeout(next, 4000); return; }
+      if (document.hidden || chatOpen()) { timer = setTimeout(next, 4000); return; }
       var it = items[idx % items.length]; idx++;
       var plan = it.p ? ' ' + esc(it.p) : '';
       var action = it.k === 'u' ? (plan ? 'upgraded to ' + NAME + plan : 'upgraded their ' + NAME + ' plan')
