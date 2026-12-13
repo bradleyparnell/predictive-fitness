@@ -18,7 +18,7 @@
   var FIRST = MOBILE ? 12000 : 4000, GAP = MOBILE ? 25000 : 14000, SHOW = 6000, MAX_PAGE = MOBILE ? 3 : 8, MAX_SESSION = MOBILE ? 6 : 16;
   function chatOpen() {
     var h = document.documentElement;
-    return /hs-messages-widget-open|hs-messages-mobile/.test(h.className) || /hs-messages-widget-open/.test(document.body.className);
+    return /hs-messages-widget-open/.test(h.className) || /hs-messages-widget-open/.test(document.body.className);
   }
 
   function ago(ts) {
