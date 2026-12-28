@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T13:23:27.764Z",
+ "updated": "2026-12-28T13:23:28.197Z",
  "brands": {
   "rundot": {
    "all": "https://podcasts.rundot.com/podcasts",
@@ -49,6 +49,13 @@
    "all": "https://podcasts.tridot.com/podcasts",
    "episodes": [
     {
+     "slug": "making-modifications-to-your-triathlon-training",
+     "title": "Making Modifications to Your Triathlon Training",
+     "image": "https://pf-podcast-assets-production.s3.amazonaws.com/podcast/uploads/episode-thumb/d109d715-ef8b-43a0-ac6e-03bb01d3dbd7.png",
+     "url": "https://podcasts.tridot.com/podcasts/making-modifications-to-your-triathlon-training",
+     "check": "200/200"
+    },
+    {
      "slug": "joel-watson-100-mile-run-through-the-sahara-desert",
      "title": "Joel Watson: 100 Mile Run Through the Sahara Desert",
      "image": "https://pf-podcast-assets-production.s3.amazonaws.com/podcast/uploads/episode-thumb/353abe76-79d4-49b6-8ddd-ef5fc3fae2a2.png",
@@ -66,8 +73,7 @@
      "slug": "heather-comer-yun-the-best-is-yet-to-come",
      "title": "Heather Comer Yun: The Best Is Yet To Come",
      "image": "https://pf-podcast-assets-production.s3.amazonaws.com/podcast/uploads/episode-thumb/b22770ad-ca8d-420d-9841-131d971b8086.png",
-     "url": "https://podcasts.tridot.com/podcasts/heather-comer-yun-the-best-is-yet-to-come",
-     "check": "200/200"
+     "url": "https://podcasts.tridot.com/podcasts/heather-comer-yun-the-best-is-yet-to-come"
     },
     {
      "slug": "part-two-answering-the-biggest-questions-about-tridot",
@@ -80,12 +86,6 @@
      "title": "Part One: Answering The Biggest Questions About TriDot",
      "image": "https://pf-podcast-assets-production.s3.amazonaws.com/podcast/uploads/episode-thumb/bc816985-23f5-4a87-a53d-5bf89f2963fd.png",
      "url": "https://podcasts.tridot.com/podcasts/part-one-answering-the-biggest-questions-about-tridot"
-    },
-    {
-     "slug": "the-story-of-supertri-and-why-you-should-totally-race-one",
-     "title": "The Story of Supertri (And Why You Should Totally Race One)",
-     "image": "https://pf-podcast-assets-production.s3.amazonaws.com/podcast/uploads/episode-thumb/c7d26f6a-e6e8-4e16-834d-cdcbec6be5b1.webp",
-     "url": "https://podcasts.tridot.com/podcasts/the-story-of-supertri-and-why-you-should-totally-race-one"
     }
    ]
   }
